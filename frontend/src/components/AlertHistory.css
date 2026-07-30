@@ -1,0 +1,57 @@
+.alert-history-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.ah-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+}
+
+.ah-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ah-item {
+  padding: 12px;
+  border-radius: 6px;
+  border-left: 3px solid;
+}
+
+.ah-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.ah-severity {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ah-date {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.ah-body {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.ah-change {
+  font-size: 12px;
+  font-weight: 600;
+}
